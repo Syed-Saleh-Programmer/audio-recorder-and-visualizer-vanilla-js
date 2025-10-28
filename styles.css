@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lobster Two", sans-serif;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+.w-full{
+    width: 100%;
+}
+.h-full{
+    height: 100%;
+}
+
+.con {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+
+.bg-primary{
+    background: violet;
+}
+.bg-light{
+    background: lightgray;
+}
+.flex{
+    display: flex;
+}
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.gap-sm{
+    gap: 10px;
+}
+
+.gap-lg{
+    gap: 20px;
+}
+.gap-xl{
+    gap: 50px;
+}
+
+.text-sm {
+  font-size: 14px;
+}
+
+.text-lg {
+  font-size: 26px;
+}
+
+.text-xl {
+  font-size: 45px;
+}
+
+.primary {
+  background: #ee82ee;
+  color: black;
+}
+.secondary{
+    background: white;
+    color: violet;
+}
+
+.f-bold {
+  font-weight: bolder;
+}
+
+.f-light {
+  font-weight: light;
+}
+
+.normal {
+  font-weight: normal;
+}
+
+
+.b-sm{
+    border: 1px solid lightgray;
+}
+.b-md{
+    border: 1px solid gray;
+}
+.b-lg{
+    border: 2px solid gray;
+}
+
+button{
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all .2s ease;
+    font-weight: bold;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+button#action-btn{
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 25px;
+    background: white;
+}
+
+h1{
+    font-size: 70px;
+}
